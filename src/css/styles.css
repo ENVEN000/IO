@@ -397,3 +397,15 @@ p, li { text-wrap: pretty; }
 .tile-ico { position: absolute; top: 16px; right: 18px; color: #fff; opacity: .92; }
 .grp-h { display: flex; align-items: center; gap: 12px; }
 .grp-h .ico { color: #fff; width: 30px; height: 30px; padding: 6px; box-sizing: content-box; border: 1px solid var(--line); border-radius: 12px; background: rgba(255, 255, 255, .04); }
+
+/* fotos ilustrativas y galería */
+.photo-fig { margin: 0; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--bg-2); }
+.photo-fig img { width: 100%; height: auto; display: block; }
+.photo-fig figcaption { padding: 12px 16px 14px; font-size: .84rem; line-height: 1.5; color: var(--muted, #9fb3d1); }
+.photo-fig figcaption b { display: block; color: var(--text); margin-bottom: 2px; }
+.photo-fig.inline { max-width: 360px; margin: 0 0 30px; }
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.gallery .photo-fig img { aspect-ratio: 3 / 4; object-fit: cover; }
+.gallery-link { margin: 22px 0 0; text-align: center; }
+.gallery-link a { color: var(--primary, #1fb6ff); font-weight: 600; }
+@media (max-width: 900px) { .gallery { grid-template-columns: 1fr; max-width: 420px; margin-inline: auto; } }

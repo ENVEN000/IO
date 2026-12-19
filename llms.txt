@@ -1,0 +1,72 @@
+# DataCenter Venezuela (ENVEN)
+
+> Construcción de centros de datos, cableado estructurado (cobre y fibra óptica), cuartos de telecomunicaciones, refrigeración, respaldo de energía y servicios de TI para empresas en Venezuela. Ubicados en Caracas; atendemos todo el territorio nacional.
+
+Sitio estático en español. Cada enlace lleva a una página con la descripción del servicio o la guía técnica.
+
+## Servicios
+
+- [Servicios de infraestructura de datos](https://io.enven.org/servicios/): Cableado estructurado, fibra óptica, centros de datos, refrigeración de precisión, respaldo de energía y seguridad para infraestructura crítica en Venezuela.
+- [Cableado estructurado en cobre: Cat6 y Cat6A](https://io.enven.org/servicios/cableado-estructurado-cobre/): Diseño e instalación de cableado estructurado en cobre Cat6 y Cat6A para oficinas, salas técnicas y centros de datos, con rotulado y certificación de cada enlace.
+- [Construcción y adecuación de centros de datos](https://io.enven.org/servicios/centros-de-datos/): Obra civil, piso técnico, climatización, energía y conectividad para centros de datos y salas de servidores. Diseño con referencia a TIA-942 y BICSI 002.
+- [Cuartos de telecomunicaciones y salas de equipos](https://io.enven.org/servicios/cuartos-de-telecomunicaciones/): Adecuación de cuartos de telecomunicaciones, salas de equipos y entradas de servicio: racks, canalización, puesta a tierra, energía y climatización.
+- [Fibra óptica: troncales, empalmes y enlaces de alta densidad](https://io.enven.org/servicios/fibra-optica/): Tendido, empalme por fusión y conectorización de fibra óptica OS2, OM3, OM4 y OM5 para troncales, edificios y centros de datos en Venezuela.
+- [Mudanza de centros de datos y salas de servidores](https://io.enven.org/servicios/mudanza-de-centros-de-datos/): Traslado de equipos y cableado con el menor tiempo fuera de línea: apagado ordenado, transporte adecuado, climatización en destino, encendido y puesta en marcha.
+- [Racks, servidores y equipos de red: montaje y gestión de cableado](https://io.enven.org/servicios/racks-y-servidores/): Suministro, montaje y configuración de racks, servidores, almacenamiento y switches, con gestión de cableado y flujo de aire ordenado.
+- [Refrigeración de precisión para salas de servidores](https://io.enven.org/servicios/refrigeracion-de-precision/): Climatización de precisión para centros de datos y salas técnicas: CRAC, CRAH, aire in-row, contención de pasillos y monitoreo de temperatura y humedad.
+- [Respaldo de energía: UPS, baterías, generadores y tierras](https://io.enven.org/servicios/respaldo-de-energia/): Diseño e instalación de UPS online, bancos de baterías, generadores, tableros de transferencia (ATS), PDUs y puesta a tierra para infraestructura de TI.
+- [Seguridad física, detección de incendio y monitoreo del entorno crítico](https://io.enven.org/servicios/seguridad-y-monitoreo/): Control de acceso, CCTV, detección temprana de incendio, supresión con agente limpio y monitoreo DCIM del ambiente para centros de datos y salas técnicas.
+
+## Certificación de cableado
+
+- [Certificación de cableado estructurado en Venezuela](https://io.enven.org/certificacion/): Certificación de cableado de cobre y fibra con equipos de campo clase Fluke DTX-1800 y DSX CableAnalyzer: pruebas, reportes y respaldo para su garantía.
+- [Certificación de fibra óptica: Tier 1 (OLTS) y Tier 2 (OTDR)](https://io.enven.org/certificacion/fibra-optica-tier-1-y-tier-2/): Cómo se certifica la fibra óptica: pérdida con OLTS (Tier 1), reflectometría con OTDR (Tier 2), inspección de conectores, encircled flux y referencias de prueba.
+- [Fluke DTX-1800 CableAnalyzer: qué hace y qué reemplazó](https://io.enven.org/certificacion/fluke-dtx-1800-cableanalyzer/): Qué mide el Fluke DTX-1800 CableAnalyzer, qué pruebas permite en cobre y fibra, por qué se descontinuó y cómo se comparan los DSX y Versiv actuales.
+- [Parámetros de prueba de un certificador de cableado](https://io.enven.org/certificacion/parametros-de-prueba/): Qué mide un certificador de cableado: mapa, longitud, atenuación, NEXT, ACR-F, return loss y alien crosstalk, y qué falla cuando no pasan.
+- [Reportes de certificación, rotulado y garantía del cableado](https://io.enven.org/certificacion/reportes-y-garantia/): Qué contiene un reporte de certificación de cableado, cómo se rotula según TIA-606 y por qué es clave para la garantía de sistema, auditorías y futuras ampliaciones.
+
+## Servicios de TI
+
+- [Infraestructura de TI y datos para empresas en Venezuela](https://io.enven.org/ti/): Virtualización, hiperconvergencia, bases de datos, replicación, respaldos, redes, firewalls y contratos de mantenimiento para centros de datos, con personal propio.
+- [Administración y monitoreo de servidores Windows y Linux](https://io.enven.org/ti/administracion-de-servidores/): Administración, parches, usuarios, monitoreo y soporte de servidores Windows y Linux, en sitio o remoto, con contrato mensual o por servicio.
+- [Auditoría y consultoría de centros de datos](https://io.enven.org/ti/auditoria-y-consultoria-de-centros-de-datos/): Evaluamos su centro de datos: energía, refrigeración, cableado, capacidad, seguridad y continuidad, con referencia a TIA-942. Informe de riesgos y plan de mejora.
+- [Contratos de mantenimiento y servicios gestionados para centros de datos](https://io.enven.org/ti/contratos-de-mantenimiento-y-servicios-gestionados/): Un contrato que agrupa mantenimiento de infraestructura, plataformas, redes y seguridad, o solo los servicios que usted elija. Personal propio.
+- [Desarrollo de software y automatización de infraestructura](https://io.enven.org/ti/desarrollo-y-automatizacion/): Desarrollo a medida, integraciones y automatización de tareas de TI con Python, Java, .NET, JavaScript, PHP, SQL y scripts. Para empresas en Venezuela.
+- [Firewalls y seguridad de infraestructura de TI](https://io.enven.org/ti/firewalls-y-seguridad-perimetral/): Implementación, configuración y administración de firewalls Fortinet, pfSense, Palo Alto, Check Point y SonicWall; VPN, segmentación y control de accesos.
+- [Administración de bases de datos en Venezuela](https://io.enven.org/ti/gestion-de-bases-de-datos/): Instalación, administración, afinamiento y seguridad de bases de datos Oracle, SQL Server, PostgreSQL y MySQL, con monitoreo y respaldos verificados.
+- [Hiperconvergencia (HCI) para empresas en Venezuela](https://io.enven.org/ti/hiperconvergencia/): Implementamos infraestructura hiperconvergente: cómputo, almacenamiento y red en nodos que crecen sumando equipos. Dimensionamiento, instalación y soporte.
+- [Manos remotas en sitio y monitoreo de infraestructura](https://io.enven.org/ti/manos-remotas-y-monitoreo/): Soporte técnico presencial para equipos de su empresa y monitoreo de energía, temperatura y servidores con alertas. Contrato mensual o por evento.
+- [Migración de servidores y datos con mínima parada](https://io.enven.org/ti/migracion-de-servidores-y-datos/): Planificamos y ejecutamos migraciones entre plataformas, equipos o sedes, con pruebas y plan de reversa. Complementa la mudanza física de centros de datos.
+- [Nube híbrida: del centro de datos a la nube](https://io.enven.org/ti/nube-hibrida/): Conectamos su centro de datos con la nube pública para respaldos, recuperación y cargas elásticas. Arquitectura, migración y administración.
+- [Replicación y recuperación ante desastres (DR)](https://io.enven.org/ti/replicacion-y-recuperacion-ante-desastres/): Replicación de datos y máquinas virtuales a un sitio alterno, plan de recuperación y pruebas periódicas. Veeam, Zerto, VMware, Nutanix y más.
+- [Respaldos empresariales y recuperación ante ransomware](https://io.enven.org/ti/respaldos-y-recuperacion-ante-ransomware/): Políticas de respaldo, copias externas e inmutables, restauraciones de prueba y recuperación ante ransomware. Veeam, Commvault, Veritas y Acronis; SAN y NAS.
+- [Retiro y desmontaje seguro de equipos de TI](https://io.enven.org/ti/retiro-seguro-de-equipos/): Desmontaje de centros de datos y retiro de equipos con borrado seguro de datos, inventario, traslado y disposición responsable. Para renovaciones y cierres de sala.
+- [Servidores y mainframes: IBM Z, Power, Dell, HPE, Lenovo y Cisco](https://io.enven.org/ti/servidores-y-mainframes/): Instalación, soporte y migración de mainframes IBM Z y LinuxONE, IBM Power, y servidores Dell, HPE, Lenovo y Cisco, en su generación actual y las dos anteriores.
+- [Sistemas UNIX (AIX y HP-UX) y plataformas SAP](https://io.enven.org/ti/sistemas-unix-aix-hp-ux-y-sap/): Soporte, administración y migración de servidores UNIX IBM AIX y HP-UX y de la infraestructura sobre la que corre SAP, con personal especializado.
+- [Switches y redes empresariales: gestión, implementación y administración](https://io.enven.org/ti/switches-y-redes/): Implementación, configuración y administración de switches y redes Cisco, Juniper, Aruba, Huawei, Ubiquiti y MikroTik; VLAN, Wi-Fi, enlaces y protección DDoS.
+- [Virtualización de servidores en Venezuela](https://io.enven.org/ti/virtualizacion-de-servidores/): Consolidamos servidores físicos en máquinas virtuales con alta disponibilidad: VMware, Hyper-V, Proxmox, Nutanix y Red Hat. Diseño, migración y soporte.
+
+## Sectores
+
+- [Sectores que atendemos](https://io.enven.org/sectores/): Infraestructura de TI para banca y seguros, salud, industria, oficinas corporativas y telecomunicaciones en Venezuela.
+- [Infraestructura de TI para banca, finanzas y seguros](https://io.enven.org/sectores/banca-y-seguros/): Infraestructura de datos para entidades financieras y aseguradoras: salas de servidores, redundancia, cableado certificado y seguridad física.
+- [Cableado y salas de control para industria y manufactura](https://io.enven.org/sectores/industria-y-manufactura/): Redes de cobre y fibra para plantas industriales y manufactura: entornos con polvo, vibración e interferencia, salas de control y enlaces entre naves.
+- [Cableado y salas técnicas para oficinas corporativas](https://io.enven.org/sectores/oficinas-corporativas/): Cableado estructurado, cuartos de telecomunicaciones y Wi-Fi para oficinas corporativas, mudanzas de sedes y edificios de varios pisos.
+- [Infraestructura de datos para clínicas, hospitales y laboratorios](https://io.enven.org/sectores/salud/): Cableado estructurado, energía de respaldo y salas técnicas para clínicas, hospitales y laboratorios: continuidad de sistemas clínicos e imagenología.
+- [Infraestructura para operadores, ISP y sitios de telecomunicaciones](https://io.enven.org/sectores/telecom-e-isp/): Salas de equipos, fibra, energía y climatización para operadores, ISP y puntos de presencia: ODF, racks, UPS, baterías y enlaces certificados.
+
+## Recursos técnicos
+
+- [Recursos técnicos](https://io.enven.org/recursos/): Notas técnicas sobre Cat6 y Cat6A, tipos de fibra, niveles de un centro de datos y cómo recibir una obra de cableado.
+- [Cat6 vs Cat6A: diferencias, distancias y cuál elegir](https://io.enven.org/recursos/cat6-vs-cat6a-cual-elegir/): Cat6 o Cat6A: ancho de banda, distancias para 10 Gb/s, diámetro de cable, apantallado y costo. Criterios prácticos para decidir según su proyecto.
+- [Checklist para recibir una obra de cableado estructurado](https://io.enven.org/recursos/checklist-recepcion-obra-de-cableado/): Qué revisar y qué pedir al recibir una obra de cableado estructurado: reportes de certificación, rotulado, planos, calibración del equipo y pruebas de aceptación.
+- [Fibra OS2, OM3, OM4 y OM5: cómo elegir el tipo adecuado](https://io.enven.org/recursos/fibra-os2-om3-om4-om5-como-elegir/): Diferencias entre fibra monomodo OS2 y multimodo OM3, OM4 y OM5: distancias, costo de transceptores, colores de cubierta y criterios prácticos de elección.
+- [Niveles de un centro de datos: Tier I a IV y rating TIA-942](https://io.enven.org/recursos/niveles-tier-de-un-centro-de-datos/): Qué significan los niveles de un centro de datos (Tier I a IV de Uptime Institute y rating 1 a 4 de TIA-942), su redundancia y cómo elegir el adecuado.
+
+## Contacto
+
+- [Contacto y cotización](https://io.enven.org/contacto/)
+- Correo: mc@enven.org
+- WhatsApp: +58 424 178 5958
+- LinkedIn: https://www.linkedin.com/company/datacenter-enven/
+- Ubicación: Caracas, Venezuela

@@ -9,7 +9,9 @@ certificacion/   pilar + 4 páginas (DTX-1800, parámetros, fibra Tier 1/2, repo
 sectores/        índice + 5 sectores
 recursos/        índice + 4 notas técnicas
 contacto/ · 404.html · sitemap.xml · robots.txt · CNAME
-css/ js/ img/
+css/ js/ img/      (publicados: styles.min.css y main.min.js, minificados)
+src/             código fuente legible (css y js); edite aquí y minifique
+llms.txt         descripción del sitio para asistentes de IA
 ```
 
 ## Publicar
@@ -22,7 +24,17 @@ css/ js/ img/
 Envíe `https://io.enven.org/sitemap.xml` en Search Console y solicite indexación de la portada, `/certificacion/` y `/servicios/`.
 
 ## Formulario
-`FORM_ENDPOINT` en `js/main.js` (Formspree). Asunto: «Solicitud de cotización - DataCenter Venezuela».
+`FORM_ENDPOINT` en `src/js/main.js` (luego minificar) (Formspree). Asunto: «Solicitud de cotización - DataCenter Venezuela».
 
 ## Nota sobre la sección de certificación
 Menciona equipos de la clase Fluke DTX-1800 / DSX / Versiv como ejemplo de capacidades. Ajuste los textos al equipo que realmente utilice y mantenga la calibración vigente.
+
+## Minificar tras editar css/js
+```
+npx esbuild src/css/styles.css --minify --outfile=css/styles.min.css
+npx esbuild src/js/main.js --minify --target=es2015 --outfile=js/main.min.js
+```
+Las páginas cargan solo los archivos `.min`; los de `src/` no se enlazan desde ninguna página.
+
+## Imágenes
+Las fotos se publican en WebP en dos tamaños (`-480` y `-800`) con `srcset`. Cada `<img>` lleva `alt`, `width`, `height`, `loading="lazy"` y `decoding="async"`. Las fotos de la galería son **ilustrativas** y así se rotulan; reemplácelas por fotos de obras propias cuando las tenga. La imagen para redes sociales es `img/og-image.jpg`.
