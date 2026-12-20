@@ -186,7 +186,7 @@ p { margin: 0 0 1em; }
 .doc-head .lead { margin: 0; }
 .doc { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 56px; padding: 52px 0 84px; align-items: start; }
 .toc { position: sticky; top: 100px; font-size: .9rem; }
-.toc h4 { font-family: var(--mono); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 12px; }
+.toc h4, .toc .toc-title { font-family: var(--mono); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 0 12px; font-weight: 700; line-height: 1.12; }
 .toc a { display: block; padding: 7px 0 7px 14px; border-left: 2px solid var(--line); color: var(--muted); line-height: 1.4; transition: color .2s, border-color .2s; }
 .toc a:hover, .toc a.on { color: var(--text); border-left-color: var(--primary); }
 .toc .toc-cta { margin-top: 22px; display: grid; gap: 8px; }
@@ -242,7 +242,7 @@ p { margin: 0 0 1em; }
 /* Footer */
 .site-footer { background: #070d19; border-top: 1px solid var(--line); padding-top: 56px; }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 34px; padding-bottom: 36px; }
-.site-footer h4 { font-family: var(--mono); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--primary); }
+.site-footer h4, .site-footer .footer-title { font-family: var(--mono); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--primary); font-weight: 700; line-height: 1.12; margin: 0 0 .5em; }
 .site-footer li { margin-bottom: 8px; font-size: .92rem; color: var(--muted); }
 .site-footer a:hover { color: var(--text); }
 .footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; padding-block: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: .86rem; }
@@ -361,7 +361,7 @@ p, li { text-wrap: pretty; }
 .nav-item:hover > .mega, .nav-item:focus-within > .mega { display: block; }
 .mega-in { background: #0f1a2e; border: 1px solid var(--line); border-radius: 22px; box-shadow: 0 24px 60px rgba(0, 0, 0, .55); padding: 22px 26px 18px; }
 .mega-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px 28px; }
-.mega-col h3 { font-family: var(--mono); font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; color: var(--primary); margin: 0 0 8px; font-weight: 500; }
+.mega-col h3, .mega-col .mega-title { font-family: var(--mono); font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; color: var(--primary); margin: 0 0 8px; font-weight: 500; }
 .mega-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
 .mega-col a { display: block; padding: 7px 10px; margin: 0 -10px; border-radius: 10px; color: #cdd9f3; font-size: .9rem; white-space: normal; }
 .mega-col a:hover { background: rgba(31, 182, 255, .12); color: #fff; }
