@@ -1,135 +1,228 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" width="560" height="520" role="img" aria-label="Racks de servidores">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" width="560" height="520" role="img" aria-label="Racks de servidores futuristas - Opción 1">
   <defs>
-    <linearGradient id="rk" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#1b2c4d"/>
-      <stop offset="1" stop-color="#0f1a2e"/>
-    </linearGradient>
-    <linearGradient id="sv" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22345a"/>
-      <stop offset="1" stop-color="#1a2a4b"/>
-    </linearGradient>
-    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
-      <stop offset="0" stop-color="#1fb6ff" stop-opacity=".35"/>
-      <stop offset="1" stop-color="#1fb6ff" stop-opacity="0"/>
+    <radialGradient id="bgGlow" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#1fb6ff" stop-opacity=".28"/>
+      <stop offset="55%" stop-color="#0f2847" stop-opacity=".14"/>
+      <stop offset="100%" stop-color="#0b1220" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="cable" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#1fb6ff"/>
-      <stop offset="1" stop-color="#22d3a6"/>
+    <linearGradient id="floorGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111d33" stop-opacity=".9"/>
+      <stop offset="100%" stop-color="#070d19" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="chassis" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e2d4a"/>
+      <stop offset="50%" stop-color="#121d33"/>
+      <stop offset="100%" stop-color="#0b1322"/>
+    </linearGradient>
+    <linearGradient id="chassisSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0a101d"/>
+      <stop offset="100%" stop-color="#152238"/>
+    </linearGradient>
+    <linearGradient id="bezel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2a3f66"/>
+      <stop offset="50%" stop-color="#1c2b48"/>
+      <stop offset="100%" stop-color="#142038"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity=".13"/>
+      <stop offset="35%" stop-color="#1fb6ff" stop-opacity=".04"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity=".2"/>
+    </linearGradient>
+    <linearGradient id="cyanBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1fb6ff"/>
+      <stop offset="100%" stop-color="#22d3a6"/>
+    </linearGradient>
+    <linearGradient id="reflect" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1fb6ff" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#1fb6ff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="neon" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="gridFloor" width="28" height="14" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 14" fill="none" stroke="#1fb6ff" stroke-opacity=".09" stroke-width="0.8"/>
+    </pattern>
     <style>
-      .led-g{fill:#22d3a6;animation:b 2s infinite}
-      .led-b{fill:#1fb6ff;animation:b 1.4s infinite}
-      .led-o{fill:#ffb547;animation:b 2.6s infinite}
-      .d2{animation-delay:.4s}.d3{animation-delay:.9s}.d4{animation-delay:1.3s}
-      @keyframes b{0%,100%{opacity:1}50%{opacity:.25}}
+      .led-g{fill:#22d3a6;animation:pulse 2.1s infinite}
+      .led-b{fill:#1fb6ff;animation:pulse 1.5s infinite}
+      .led-o{fill:#ffb547;animation:pulse 2.7s infinite}
+      .d1{animation-delay:.3s}.d2{animation-delay:.8s}.d3{animation-delay:1.2s}
+      @keyframes pulse{0%,100%{opacity:1}50%{opacity:.28}}
     </style>
   </defs>
 
-  <ellipse cx="280" cy="260" rx="260" ry="240" fill="url(#glow)"/>
-  <ellipse cx="280" cy="490" rx="230" ry="16" fill="#000" opacity=".35"/>
+  <!-- Atmósfera y piso técnico -->
+  <ellipse cx="280" cy="245" rx="265" ry="220" fill="url(#bgGlow)"/>
+  <polygon points="30,475 530,475 556,515 4,515" fill="url(#floorGrad)"/>
+  <polygon points="30,475 530,475 556,515 4,515" fill="url(#gridFloor)"/>
+  <ellipse cx="280" cy="482" rx="235" ry="12" fill="#000" opacity=".55"/>
 
-  <!-- Rack izquierdo -->
+  <!-- Bandeja superior de fibra óptica -->
+  <path d="M115,88 L115,62 L455,62 L455,108" fill="none" stroke="#1d3054" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M115,88 L115,62 L455,62 L455,108" fill="none" stroke="url(#cyanBar)" stroke-width="1.6" stroke-dasharray="6 4" opacity=".75"/>
+
+  <!-- RACK IZQUIERDO (con profundidad 3D) -->
   <g>
-    <rect x="40" y="90" width="150" height="390" rx="10" fill="url(#rk)" stroke="#2c4272" stroke-width="2"/>
-    <g fill="url(#sv)" stroke="#33508a" stroke-width="1">
-      <rect x="52" y="104" width="126" height="30" rx="4"/>
-      <rect x="52" y="142" width="126" height="30" rx="4"/>
-      <rect x="52" y="180" width="126" height="30" rx="4"/>
-      <rect x="52" y="218" width="126" height="30" rx="4"/>
-      <rect x="52" y="256" width="126" height="30" rx="4"/>
-      <rect x="52" y="294" width="126" height="30" rx="4"/>
-      <rect x="52" y="332" width="126" height="30" rx="4"/>
-      <rect x="52" y="370" width="126" height="30" rx="4"/>
-      <rect x="52" y="408" width="126" height="56" rx="4"/>
+    <polygon points="32,96 44,88 44,474 32,468" fill="url(#chassisSide)" stroke="#243a63" stroke-width="1"/>
+    <rect x="44" y="88" width="144" height="386" rx="6" fill="url(#chassis)" stroke="#324f82" stroke-width="1.8"/>
+    <rect x="48" y="92" width="136" height="378" rx="4" fill="#0b1220" stroke="#1d2f52" stroke-width="1"/>
+    <!-- Unidades 1U/2U -->
+    <g fill="url(#bezel)" stroke="#2a4370" stroke-width=".9">
+      <rect x="53" y="98" width="126" height="28" rx="2"/>
+      <rect x="53" y="131" width="126" height="28" rx="2"/>
+      <rect x="53" y="164" width="126" height="28" rx="2"/>
+      <rect x="53" y="197" width="126" height="28" rx="2"/>
+      <rect x="53" y="230" width="126" height="28" rx="2"/>
+      <rect x="53" y="263" width="126" height="28" rx="2"/>
+      <rect x="53" y="296" width="126" height="28" rx="2"/>
+      <rect x="53" y="329" width="126" height="28" rx="2"/>
+      <rect x="53" y="362" width="126" height="28" rx="2"/>
+      <rect x="53" y="396" width="126" height="66" rx="3"/>
     </g>
-    <g stroke="#0b1220" stroke-width="3" stroke-linecap="round" opacity=".7">
-      <path d="M92 119h50M92 157h50M92 195h50M92 233h50M92 271h50M92 309h50M92 347h50M92 385h50"/>
+    <!-- Bahías de discos y ventilación -->
+    <g fill="#080e1a" opacity=".85">
+      <rect x="86" y="104" width="68" height="16" rx="1.5"/>
+      <rect x="86" y="137" width="68" height="16" rx="1.5"/>
+      <rect x="86" y="170" width="68" height="16" rx="1.5"/>
+      <rect x="86" y="203" width="68" height="16" rx="1.5"/>
+      <rect x="86" y="236" width="68" height="16" rx="1.5"/>
+      <rect x="86" y="269" width="68" height="16" rx="1.5"/>
+      <rect x="86" y="302" width="68" height="16" rx="1.5"/>
+      <rect x="86" y="335" width="68" height="16" rx="1.5"/>
+      <rect x="86" y="368" width="68" height="16" rx="1.5"/>
     </g>
-    <g>
-      <circle class="led-g" cx="66" cy="119" r="3"/><circle class="led-b d2" cx="76" cy="119" r="3"/>
-      <circle class="led-g d3" cx="66" cy="157" r="3"/><circle class="led-g" cx="76" cy="157" r="3"/>
-      <circle class="led-b" cx="66" cy="195" r="3"/><circle class="led-o d2" cx="76" cy="195" r="3"/>
-      <circle class="led-g d2" cx="66" cy="233" r="3"/><circle class="led-g d4" cx="76" cy="233" r="3"/>
-      <circle class="led-b d3" cx="66" cy="271" r="3"/><circle class="led-g" cx="76" cy="271" r="3"/>
-      <circle class="led-g" cx="66" cy="309" r="3"/><circle class="led-b d2" cx="76" cy="309" r="3"/>
-      <circle class="led-o d4" cx="66" cy="347" r="3"/><circle class="led-g" cx="76" cy="347" r="3"/>
-      <circle class="led-g d2" cx="66" cy="385" r="3"/><circle class="led-b" cx="76" cy="385" r="3"/>
+    <!-- LEDs -->
+    <g filter="url(#neon)">
+      <circle class="led-g" cx="64" cy="112" r="2.4"/><circle class="led-b d1" cx="73" cy="112" r="2.4"/>
+      <circle class="led-g d2" cx="64" cy="145" r="2.4"/><circle class="led-g" cx="73" cy="145" r="2.4"/>
+      <circle class="led-b" cx="64" cy="178" r="2.4"/><circle class="led-o d1" cx="73" cy="178" r="2.4"/>
+      <circle class="led-g d1" cx="64" cy="211" r="2.4"/><circle class="led-g d3" cx="73" cy="211" r="2.4"/>
+      <circle class="led-b d2" cx="64" cy="244" r="2.4"/><circle class="led-g" cx="73" cy="244" r="2.4"/>
+      <circle class="led-g" cx="64" cy="277" r="2.4"/><circle class="led-b d1" cx="73" cy="277" r="2.4"/>
+      <circle class="led-g d3" cx="64" cy="310" r="2.4"/><circle class="led-g" cx="73" cy="310" r="2.4"/>
+      <circle class="led-b d1" cx="64" cy="343" r="2.4"/><circle class="led-g d2" cx="73" cy="343" r="2.4"/>
+      <circle class="led-g" cx="64" cy="376" r="2.4"/><circle class="led-b d3" cx="73" cy="376" r="2.4"/>
     </g>
+    <!-- Puerta de cristal ahumado -->
+    <polygon points="48,92 184,92 184,470 48,470" fill="url(#glass)"/>
+    <polygon points="48,92 128,92 48,260" fill="#ffffff" opacity=".045"/>
+    <rect x="44" y="474" width="144" height="4" rx="2" fill="url(#cyanBar)" opacity=".45"/>
   </g>
 
-  <!-- Rack central (principal) -->
+  <!-- RACK CENTRAL (PRINCIPAL) -->
   <g>
-    <rect x="205" y="40" width="170" height="440" rx="12" fill="url(#rk)" stroke="#1fb6ff" stroke-width="2.5"/>
-    <g fill="url(#sv)" stroke="#3b6fc0" stroke-width="1">
-      <rect x="218" y="56" width="144" height="34" rx="4"/>
-      <rect x="218" y="98" width="144" height="34" rx="4"/>
-      <rect x="218" y="140" width="144" height="34" rx="4"/>
-      <rect x="218" y="182" width="144" height="34" rx="4"/>
-      <rect x="218" y="224" width="144" height="34" rx="4"/>
-      <rect x="218" y="266" width="144" height="34" rx="4"/>
-      <rect x="218" y="308" width="144" height="34" rx="4"/>
-      <rect x="218" y="350" width="144" height="34" rx="4"/>
-      <rect x="218" y="392" width="144" height="74" rx="4"/>
+    <rect x="198" y="34" width="166" height="442" rx="8" fill="url(#chassis)" stroke="#1fb6ff" stroke-width="2" filter="url(#neon)"/>
+    <rect x="198" y="34" width="166" height="442" rx="8" fill="url(#chassis)" stroke="#1fb6ff" stroke-width="1.6"/>
+    <rect x="204" y="42" width="154" height="426" rx="4" fill="#09101c" stroke="#223a66" stroke-width="1"/>
+    <!-- Tira LED vertical interior -->
+    <line x1="207" y1="48" x2="207" y2="462" stroke="#1fb6ff" stroke-width="1.5" opacity=".55"/>
+    <line x1="355" y1="48" x2="355" y2="462" stroke="#22d3a6" stroke-width="1.5" opacity=".45"/>
+
+    <!-- Servidores y Switch ToR -->
+    <g fill="url(#bezel)" stroke="#355894" stroke-width=".95">
+      <rect x="212" y="50" width="138" height="30" rx="2.5"/>
+      <rect x="212" y="85" width="138" height="30" rx="2.5"/>
+      <rect x="212" y="120" width="138" height="30" rx="2.5"/>
+      <rect x="212" y="155" width="138" height="30" rx="2.5"/>
+      <rect x="212" y="190" width="138" height="30" rx="2.5"/>
+      <rect x="212" y="225" width="138" height="30" rx="2.5"/>
+      <rect x="212" y="260" width="138" height="30" rx="2.5"/>
+      <rect x="212" y="295" width="138" height="30" rx="2.5"/>
+      <rect x="212" y="330" width="138" height="38" rx="2.5"/>
+      <!-- Módulo UPS inferior -->
+      <rect x="212" y="376" width="138" height="84" rx="4" fill="#101b30" stroke="#284778" stroke-width="1.2"/>
     </g>
-    <g stroke="#0b1220" stroke-width="3" stroke-linecap="round" opacity=".7">
-      <path d="M262 73h70M262 115h70M262 157h70M262 199h70M262 241h70M262 283h70M262 325h70M262 367h70"/>
+
+    <!-- Puertos de red y bahías -->
+    <g fill="#070c16">
+      <rect x="248" y="56" width="88" height="18" rx="2"/>
+      <rect x="248" y="91" width="88" height="18" rx="2"/>
+      <rect x="248" y="126" width="88" height="18" rx="2"/>
+      <rect x="248" y="161" width="88" height="18" rx="2"/>
+      <rect x="248" y="196" width="88" height="18" rx="2"/>
+      <rect x="248" y="231" width="88" height="18" rx="2"/>
+      <rect x="248" y="266" width="88" height="18" rx="2"/>
+      <rect x="248" y="301" width="88" height="18" rx="2"/>
     </g>
-    <g>
-      <circle class="led-g" cx="234" cy="73" r="3.5"/><circle class="led-b d2" cx="246" cy="73" r="3.5"/>
-      <circle class="led-b d3" cx="234" cy="115" r="3.5"/><circle class="led-g" cx="246" cy="115" r="3.5"/>
-      <circle class="led-g d2" cx="234" cy="157" r="3.5"/><circle class="led-g d4" cx="246" cy="157" r="3.5"/>
-      <circle class="led-o" cx="234" cy="199" r="3.5"/><circle class="led-g d3" cx="246" cy="199" r="3.5"/>
-      <circle class="led-b" cx="234" cy="241" r="3.5"/><circle class="led-b d2" cx="246" cy="241" r="3.5"/>
-      <circle class="led-g d4" cx="234" cy="283" r="3.5"/><circle class="led-g" cx="246" cy="283" r="3.5"/>
-      <circle class="led-g d2" cx="234" cy="325" r="3.5"/><circle class="led-o d3" cx="246" cy="325" r="3.5"/>
-      <circle class="led-b d3" cx="234" cy="367" r="3.5"/><circle class="led-g" cx="246" cy="367" r="3.5"/>
+    <!-- Cables patch fibra óptica -->
+    <path d="M255,66 C242,84 242,115 255,134" fill="none" stroke="#1fb6ff" stroke-width="1.8" opacity=".85"/>
+    <path d="M262,66 C249,88 249,150 262,170" fill="none" stroke="#22d3a6" stroke-width="1.6" opacity=".8"/>
+    <path d="M328,66 C340,95 340,180 328,204" fill="none" stroke="#1fb6ff" stroke-width="1.5" opacity=".7"/>
+
+    <!-- LEDs centrales -->
+    <g filter="url(#neon)">
+      <circle class="led-g" cx="225" cy="65" r="2.8"/><circle class="led-b d1" cx="235" cy="65" r="2.8"/>
+      <circle class="led-b d2" cx="225" cy="100" r="2.8"/><circle class="led-g" cx="235" cy="100" r="2.8"/>
+      <circle class="led-g d1" cx="225" cy="135" r="2.8"/><circle class="led-g d3" cx="235" cy="135" r="2.8"/>
+      <circle class="led-o" cx="225" cy="170" r="2.8"/><circle class="led-g d2" cx="235" cy="170" r="2.8"/>
+      <circle class="led-b" cx="225" cy="205" r="2.8"/><circle class="led-b d1" cx="235" cy="205" r="2.8"/>
+      <circle class="led-g d3" cx="225" cy="240" r="2.8"/><circle class="led-g" cx="235" cy="240" r="2.8"/>
+      <circle class="led-g d1" cx="225" cy="275" r="2.8"/><circle class="led-b d2" cx="235" cy="275" r="2.8"/>
+      <circle class="led-b d2" cx="225" cy="310" r="2.8"/><circle class="led-g" cx="235" cy="310" r="2.8"/>
     </g>
-    <!-- UPS -->
-    <text x="232" y="420" fill="#9fb0cf" font-family="monospace" font-size="11">UPS · 98%</text>
-    <rect x="232" y="430" width="100" height="8" rx="4" fill="#0b1220"/>
-    <rect x="232" y="430" width="98" height="8" rx="4" fill="#22d3a6"/>
-    <path d="M345 410l-8 12h6l-2 10 9-13h-6l1-9z" fill="#ffb547"/>
+
+    <!-- Display UPS -->
+    <rect x="222" y="386" width="118" height="64" rx="3" fill="#070d18" stroke="#1e355c" stroke-width="1"/>
+    <text x="232" y="405" fill="#9fb0cf" font-family="monospace" font-size="10.5" font-weight="bold">UPS ONLINE · 98%</text>
+    <rect x="232" y="415" width="96" height="8" rx="4" fill="#13223d"/>
+    <rect x="232" y="415" width="94" height="8" rx="4" fill="url(#cyanBar)" filter="url(#neon)"/>
+    <text x="232" y="439" fill="#22d3a6" font-family="monospace" font-size="9">2N REDUNDANCY · OK</text>
+    <path d="M332 396l-6 9h4.5l-1.5 8 7-10h-4.5l.5-7z" fill="#ffb547"/>
+
+    <!-- Cristal frontal -->
+    <polygon points="204,42 358,42 358,468 204,468" fill="url(#glass)"/>
+    <polygon points="204,42 300,42 204,240" fill="#ffffff" opacity=".05"/>
+    <rect x="202" y="476" width="158" height="4" rx="2" fill="url(#cyanBar)" filter="url(#neon)"/>
   </g>
 
-  <!-- Rack derecho -->
+  <!-- RACK DERECHO (con profundidad 3D y refrigeración) -->
   <g>
-    <rect x="390" y="110" width="130" height="370" rx="10" fill="url(#rk)" stroke="#2c4272" stroke-width="2"/>
-    <g fill="url(#sv)" stroke="#33508a" stroke-width="1">
-      <rect x="401" y="124" width="108" height="30" rx="4"/>
-      <rect x="401" y="162" width="108" height="30" rx="4"/>
-      <rect x="401" y="200" width="108" height="30" rx="4"/>
-      <rect x="401" y="238" width="108" height="30" rx="4"/>
-      <rect x="401" y="276" width="108" height="30" rx="4"/>
-      <rect x="401" y="314" width="108" height="30" rx="4"/>
-      <rect x="401" y="352" width="108" height="30" rx="4"/>
-      <rect x="401" y="390" width="108" height="76" rx="4"/>
+    <polygon points="516,108 528,116 528,468 516,474" fill="url(#chassisSide)" stroke="#243a63" stroke-width="1"/>
+    <rect x="376" y="108" width="140" height="366" rx="6" fill="url(#chassis)" stroke="#324f82" stroke-width="1.8"/>
+    <rect x="382" y="114" width="128" height="354" rx="4" fill="#0b1220" stroke="#1d2f52" stroke-width="1"/>
+    <g fill="url(#bezel)" stroke="#2a4370" stroke-width=".9">
+      <rect x="387" y="120" width="118" height="28" rx="2"/>
+      <rect x="387" y="153" width="118" height="28" rx="2"/>
+      <rect x="387" y="186" width="118" height="28" rx="2"/>
+      <rect x="387" y="219" width="118" height="28" rx="2"/>
+      <rect x="387" y="252" width="118" height="28" rx="2"/>
+      <rect x="387" y="285" width="118" height="28" rx="2"/>
+      <rect x="387" y="318" width="118" height="28" rx="2"/>
+      <rect x="387" y="352" width="118" height="108" rx="3" fill="#0f1a2f" stroke="#284778"/>
     </g>
-    <g stroke="#0b1220" stroke-width="3" stroke-linecap="round" opacity=".7">
-      <path d="M440 139h50M440 177h50M440 215h50M440 253h50M440 291h50M440 329h50M440 367h50"/>
+    <g fill="#080e1a" opacity=".85">
+      <rect x="420" y="126" width="66" height="16" rx="1.5"/>
+      <rect x="420" y="159" width="66" height="16" rx="1.5"/>
+      <rect x="420" y="192" width="66" height="16" rx="1.5"/>
+      <rect x="420" y="225" width="66" height="16" rx="1.5"/>
+      <rect x="420" y="258" width="66" height="16" rx="1.5"/>
+      <rect x="420" y="291" width="66" height="16" rx="1.5"/>
+      <rect x="420" y="324" width="66" height="16" rx="1.5"/>
     </g>
-    <g>
-      <circle class="led-g d2" cx="415" cy="139" r="3"/><circle class="led-b" cx="425" cy="139" r="3"/>
-      <circle class="led-g" cx="415" cy="177" r="3"/><circle class="led-g d3" cx="425" cy="177" r="3"/>
-      <circle class="led-o d2" cx="415" cy="215" r="3"/><circle class="led-b d4" cx="425" cy="215" r="3"/>
-      <circle class="led-g d4" cx="415" cy="253" r="3"/><circle class="led-g" cx="425" cy="253" r="3"/>
-      <circle class="led-b" cx="415" cy="291" r="3"/><circle class="led-g d2" cx="425" cy="291" r="3"/>
-      <circle class="led-g d3" cx="415" cy="329" r="3"/><circle class="led-b" cx="425" cy="329" r="3"/>
-      <circle class="led-g" cx="415" cy="367" r="3"/><circle class="led-o d3" cx="425" cy="367" r="3"/>
+    <g filter="url(#neon)">
+      <circle class="led-g d1" cx="398" cy="134" r="2.4"/><circle class="led-b" cx="407" cy="134" r="2.4"/>
+      <circle class="led-g" cx="398" cy="167" r="2.4"/><circle class="led-g d2" cx="407" cy="167" r="2.4"/>
+      <circle class="led-o d1" cx="398" cy="200" r="2.4"/><circle class="led-b d3" cx="407" cy="200" r="2.4"/>
+      <circle class="led-g d3" cx="398" cy="233" r="2.4"/><circle class="led-g" cx="407" cy="233" r="2.4"/>
+      <circle class="led-b" cx="398" cy="266" r="2.4"/><circle class="led-g d1" cx="407" cy="266" r="2.4"/>
+      <circle class="led-g d2" cx="398" cy="299" r="2.4"/><circle class="led-b d2" cx="407" cy="299" r="2.4"/>
+      <circle class="led-g" cx="398" cy="332" r="2.4"/><circle class="led-o d2" cx="407" cy="332" r="2.4"/>
     </g>
-    <!-- ventilador / refrigeración -->
-    <g transform="translate(455 428)" stroke="#1fb6ff" stroke-width="3" stroke-linecap="round" fill="none">
-      <circle r="24" stroke-width="2" opacity=".6"/>
-      <path d="M0 0L0 -18M0 0L15.6 9M0 0L-15.6 9">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3s" repeatCount="indefinite"/>
-      </path>
+    <!-- Unidad de enfriamiento In-Row -->
+    <circle cx="446" cy="400" r="28" fill="#070d18" stroke="#1fb6ff" stroke-width="1.5"/>
+    <circle cx="446" cy="400" r="20" fill="none" stroke="#1fb6ff" stroke-opacity=".35" stroke-width="1" stroke-dasharray="4 3"/>
+    <g transform="translate(446 400)" stroke="#1fb6ff" stroke-width="2.4" stroke-linecap="round">
+      <path d="M0-17v34M-15-8.5l30 17M-15 8.5l30-17"/>
+      <circle cx="0" cy="0" r="5" fill="#0b1220"/>
     </g>
+    <text x="415" y="448" fill="#1fb6ff" font-family="monospace" font-size="9">CRAC · 19.5°C</text>
+    <polygon points="382,114 510,114 510,468 382,468" fill="url(#glass)"/>
+    <rect x="376" y="474" width="140" height="4" rx="2" fill="url(#cyanBar)" opacity=".45"/>
   </g>
 
-  <!-- Cables de red -->
-  <g fill="none" stroke="url(#cable)" stroke-width="3" stroke-linecap="round" opacity=".9">
-    <path d="M190 160C198 160 198 130 205 130"/>
-    <path d="M190 240C200 240 196 200 205 200"/>
-    <path d="M375 150C383 150 383 170 390 170"/>
-    <path d="M375 270C383 270 383 250 390 250"/>
-  </g>
+  <!-- Reflejo sutil en el suelo -->
+  <rect x="44" y="480" width="144" height="26" fill="url(#reflect)" opacity=".35"/>
+  <rect x="202" y="482" width="158" height="30" fill="url(#reflect)" opacity=".55"/>
+  <rect x="376" y="480" width="140" height="26" fill="url(#reflect)" opacity=".35"/>
 </svg>
