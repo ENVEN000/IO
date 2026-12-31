@@ -1,6 +1,21 @@
 (function () {
   "use strict";
 
+  function initToTop() {
+    var up = document.createElement("button");
+    up.type = "button"; up.className = "to-top"; up.setAttribute("aria-label", "Volver al inicio de la página");
+    up.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>';
+    document.body.appendChild(up);
+    function toggleUp() { up.classList.toggle("show", (window.pageYOffset || document.documentElement.scrollTop) > 400); }
+    window.addEventListener("scroll", toggleUp, { passive: true }); toggleUp();
+    up.addEventListener("click", function () {
+      var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: calm ? "auto" : "smooth" });
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", initToTop); else initToTop();
+
+
   // Menú móvil
   var toggle = document.getElementById("menu-toggle");
   var mobile = document.getElementById("nav-mobile");

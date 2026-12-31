@@ -409,3 +409,9 @@ p, li { text-wrap: pretty; }
 .gallery-link { margin: 22px 0 0; text-align: center; }
 .gallery-link a { color: var(--primary, #1fb6ff); font-weight: 600; }
 @media (max-width: 900px) { .gallery { grid-template-columns: 1fr; max-width: 420px; margin-inline: auto; } }
+
+.to-top{position:fixed;right:25px;bottom:88px;width:46px;height:46px;border-radius:50%;background:#16233d;border:2px solid #1fb6ff;display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,.3);z-index:59;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s;padding:0}
+.to-top svg{width:20px;height:20px;fill:none;stroke:#1fb6ff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.to-top.show{opacity:1;visibility:visible;transform:none}.to-top:hover{background:#1d2f52}
+.to-top:focus-visible{outline:3px solid #1fb6ff;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.to-top{transition:none}}
