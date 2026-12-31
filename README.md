@@ -39,17 +39,8 @@ Las páginas cargan solo los archivos `.min`; los de `src/` no se enlazan desde 
 ## Imágenes
 Las fotos se publican en WebP en dos tamaños (`-480` y `-800`) con `srcset`. Cada `<img>` lleva `alt`, `width`, `height`, `loading="lazy"` y `decoding="async"`. Las fotos de la galería son **ilustrativas** y así se rotulan; reemplácelas por fotos de obras propias cuando las tenga. La imagen para redes sociales es `img/og-image.jpg`.
 
-## Cómo se edita este sitio (generador)
+## Cómo se edita este sitio
 
-Las páginas HTML de la raíz **se generan**; no se editan a mano.
-
-- `src/site.json`: datos que se repiten (teléfono, WhatsApp, correo, enlaces de Google y LinkedIn). Se cambian una sola vez.
-- `src/partials/`: menú (`nav.html`), pie (`footer.html`) y botones flotantes (`tail.html`).
-- `src/pages/<ruta>/index.html`: cabecera (título, descripción, JSON-LD) y contenido de cada página.
-- `src/css/styles.css` y `src/js/main.js`: fuentes de estilos y scripts; se minifican a `css/styles.min.css` y `js/main.min.js` con esbuild.
-
-Comandos:
-
-    python build.py           # regenera las páginas
-    python build.py --check   # comprueba que lo publicado coincide con el generador
-    python check.py           # títulos, H1, canónicas, enlaces, JSON-LD y sitemap
+Las páginas HTML de este repositorio **se generan** desde un repositorio privado (`ENVEN000/generador-io`),
+donde viven las plantillas, los datos del sitio (teléfono, WhatsApp, correo) y las fuentes de estilos y scripts.
+No se editan a mano aquí: se cambia el generador, se ejecuta `python build.py` y se sube el resultado a este repositorio.
