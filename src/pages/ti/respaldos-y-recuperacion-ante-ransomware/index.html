@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Respaldos empresariales y protección ante ransomware</title>
+  <meta name="description" content="Políticas de respaldo, copias externas e inmutables, restauraciones de prueba y recuperación ante ransomware con Veeam, Commvault, Veritas y Acronis.">
+  <meta name="theme-color" content="#0b1220">
+  <link rel="canonical" href="https://io.enven.org/ti/respaldos-y-recuperacion-ante-ransomware/">
+  <link rel="icon" type="image/svg+xml" href="{{root}}img/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_VE">
+  <meta property="og:site_name" content="Data Center ENVEN">
+  <meta property="og:url" content="https://io.enven.org/ti/respaldos-y-recuperacion-ante-ransomware/">
+  <meta property="og:title" content="Respaldos empresariales y protección ante ransomware">
+  <meta property="og:description" content="Políticas de respaldo, copias externas e inmutables, restauraciones de prueba y recuperación ante ransomware con Veeam, Commvault, Veritas y Acronis.">
+  <meta property="og:image" content="https://io.enven.org/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Data Center ENVEN: construcción de centros de datos y cableado estructurado">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet"></noscript>
+  <link rel="stylesheet" href="{{root}}css/styles.min.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://io.enven.org/#negocio",
+      "name": "Data Center ENVEN",
+      "alternateName": "DataCenter Venezuela",
+      "url": "https://io.enven.org/",
+      "image": "https://io.enven.org/img/og-image.jpg",
+      "logo": "https://io.enven.org/img/logo.svg",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "ENVEN",
+        "url": "{{parent_url}}"
+      },
+      "telephone": "{{phone_intl}}",
+      "email": "{{email}}",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Caracas",
+        "addressCountry": "VE"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 10.4806,
+        "longitude": -66.9036
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "hasMap": "{{maps_url}}",
+      "sameAs": [
+        "{{maps_url}}",
+        "{{linkedin_url}}"
+      ],
+      "description": "Construcción de centros de datos, cableado estructurado, certificación de cableado, fibra óptica, refrigeración de precisión y respaldo de energía en Venezuela.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Venezuela"
+      }
+    },
+    {
+      "@type": "Service",
+      "name": "Respaldos empresariales y recuperación ante ransomware",
+      "description": "Políticas de respaldo, copias externas e inmutables, restauraciones de prueba y recuperación ante ransomware. Veeam, Commvault, Veritas y Acronis; SAN y NAS.",
+      "url": "https://io.enven.org/ti/respaldos-y-recuperacion-ante-ransomware/",
+      "provider": {
+        "@id": "https://io.enven.org/#negocio"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Venezuela"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://io.enven.org/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "TI y datos",
+          "item": "https://io.enven.org/ti/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Respaldos y recuperación ante ransomware",
+          "item": "https://io.enven.org/ti/respaldos-y-recuperacion-ante-ransomware/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué es una copia inmutable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Una copia que no se puede modificar ni borrar durante un período, aunque alguien tenga credenciales de administrador."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cada cuánto se prueban las restauraciones?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lo definimos por criticidad; los sistemas más importantes se prueban con mayor frecuencia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Sirven los respaldos en cinta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, como una copia aislada adicional, siempre que se prueben y se guarden bien."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  {{nav}}<main id="contenido">
+    <section class="doc-head"><div class="container"><div class="head-ico"><svg class="ico" viewBox="0 0 48 48" width="64" height="64" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 24a16 16 0 1 0 5-11.6"/><path d="M8 8v7h7M24 15v10l6 4"/></svg></div>
+      <nav class="pills" aria-label="Ruta de navegación"><a href="/">Inicio</a><a href="/ti/">TI y datos</a><span>Respaldos y recuperación ante ransomware</span></nav>
+      <h1>Respaldos empresariales y recuperación ante ransomware</h1>
+      <p class="lead">Un respaldo que nunca se probó no es una garantía. Diseñamos políticas de respaldo con copias locales, externas e inmutables, restauraciones de prueba y un plan de recuperación para el caso en que un ataque cifre sus datos.</p>
+      
+    </div></section>
+    <div class="container doc">
+      <aside class="toc" aria-label="Contenido de la página">
+        <div class="toc-title">En esta página</div><nav><a href="#la-regla-de-las-copias">La regla de las copias</a><a href="#que-hacemos">Qué hacemos</a><a href="#como-se-conecta-con-el-resto">Cómo se conecta con el resto</a><a href="#preguntas-frecuentes">Preguntas frecuentes</a></nav>
+        <div class="toc-cta"><a class="btn btn-primary" href="/contacto/">Agendar evaluación</a><a class="btn btn-ghost" href="{{wa_url}}" target="_blank" rel="noopener">WhatsApp</a></div>
+      </aside>
+      <article class="prose">
+        <section class="facts" aria-label="Ficha técnica"><h2>Ficha técnica</h2><dl><div><dt>Herramientas</dt><dd>Veeam, Commvault, Veritas, Acronis</dd></div><div><dt>Almacenamiento</dt><dd>SAN, NAS y copias externas</dd></div><div><dt>Protección</dt><dd>Copias inmutables y aisladas</dd></div><div><dt>Entregable</dt><dd>Política de respaldo y pruebas de restauración</dd></div></dl></section>
+        
+        <h2 id="la-regla-de-las-copias">La regla de las copias</h2>
+<p>Una práctica sólida es mantener varias copias, en medios distintos y al menos una fuera del sitio. A eso agregamos una copia inmutable, que no puede modificarse ni borrarse durante un período definido, y que es la que permite recuperarse cuando el atacante también llega a los respaldos.</p>
+<h2 id="que-hacemos">Qué hacemos</h2>
+<ul>
+<li>Inventario de sistemas y definición de qué se respalda y con qué frecuencia.</li>
+<li>Implementación de la plataforma de respaldo y del almacenamiento SAN o NAS.</li>
+<li>Copias externas e inmutables, con accesos separados del dominio principal.</li>
+<li>Restauraciones de prueba programadas y reportes.</li>
+<li>Plan de recuperación ante ransomware: aislamiento, limpieza y orden de restauración.</li>
+</ul>
+<h2 id="como-se-conecta-con-el-resto">Cómo se conecta con el resto</h2>
+<p>Los respaldos protegen los datos; la <a href="/ti/replicacion-y-recuperacion-ante-desastres/">replicación</a> acorta el tiempo de recuperación; los <a href="/ti/firewalls-y-seguridad-perimetral/">firewalls</a> reducen la probabilidad del ataque. Funcionan mejor juntos.</p>
+        
+        <div class="faq-block"><h2 id="preguntas-frecuentes">Preguntas frecuentes</h2><div class="faq"><details><summary>¿Qué es una copia inmutable?</summary><p>Una copia que no se puede modificar ni borrar durante un período, aunque alguien tenga credenciales de administrador.</p></details><details><summary>¿Cada cuánto se prueban las restauraciones?</summary><p>Lo definimos por criticidad; los sistemas más importantes se prueban con mayor frecuencia.</p></details><details><summary>¿Sirven los respaldos en cinta?</summary><p>Sí, como una copia aislada adicional, siempre que se prueben y se guarden bien.</p></details></div></div>
+        <div class="see-also"><h2>Continúe explorando</h2><div class="see-grid"><a href="/ti/replicacion-y-recuperacion-ante-desastres/"><small>TI y datos</small>Replicación y recuperación ante desastres</a><a href="/ti/firewalls-y-seguridad-perimetral/"><small>TI y datos</small>Firewalls y seguridad perimetral</a><a href="/ti/gestion-de-bases-de-datos/"><small>TI y datos</small>Gestión de bases de datos</a><a href="/ti/"><small>TI y datos</small>Todos los servicios de TI</a></div></div>
+      </article>
+    </div>
+    <section class="cta-final"><div class="container">
+      <span class="tag">Evaluación técnica</span>
+      <h2>Cuéntenos qué infraestructura necesita construir, ampliar o certificar.</h2><p>Una sala de servidores, un enlace de fibra o un cableado heredado que nadie documentó: agende una evaluación técnica y le proponemos el alcance.</p>
+      <div class="hero-actions"><a class="btn btn-primary btn-lg" href="/contacto/">Agendar evaluación</a><a class="btn btn-wa btn-lg" href="{{wa_url}}" target="_blank" rel="noopener">WhatsApp</a></div>
+    </div></section>
+  </main>
+  {{footer}}{{tail}}
